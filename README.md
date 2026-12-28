@@ -1,6 +1,8 @@
 Php Web Application Installer
 ===
 
+[![AI-assisted PRs welcome](https://img.shields.io/badge/AI--assisted_PRs-welcome-brightgreen)](AI_POLICY.md)
+
 My first try to build a universal web application installer.
 
 I will try to build it as generic and simple as possible.
